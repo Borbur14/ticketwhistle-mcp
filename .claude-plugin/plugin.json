@@ -1,0 +1,24 @@
+{
+  "name": "ticketwhistle",
+  "version": "1.0.0",
+  "description": "Find out when football tickets go on sale for 300+ clubs, read from official club websites, and set up free email alerts before sales open.",
+  "author": {
+    "name": "Borja Burguillos",
+    "email": "hola@ticketwhistle.com",
+    "url": "https://ticketwhistle.com"
+  },
+  "homepage": "https://ticketwhistle.com/en/legal/developers.html",
+  "repository": "https://github.com/Borbur14/ticketwhistle-mcp",
+  "license": "MIT",
+  "keywords": [
+    "football",
+    "soccer",
+    "tickets",
+    "ticket sales",
+    "ticket alerts",
+    "Premier League",
+    "LaLiga",
+    "Champions League"
+  ],
+  "privacyPolicyUrl": "https://ticketwhistle.com/en/legal/privacy.html"
+}

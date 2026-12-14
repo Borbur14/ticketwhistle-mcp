@@ -1,0 +1,15 @@
+{
+  "name": "ticketwhistle",
+  "owner": {
+    "name": "Borja Burguillos",
+    "email": "hola@ticketwhistle.com"
+  },
+  "plugins": [
+    {
+      "name": "ticketwhistle",
+      "source": "./",
+      "description": "Find out when football tickets go on sale for 300+ clubs, read from official club websites, and set up free email alerts before sales open."
+    }
+  ],
+  "description": "Football ticket sale alerts for Claude: when tickets go on sale for 300+ clubs, from official club sources."
+}

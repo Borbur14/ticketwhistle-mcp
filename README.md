@@ -39,6 +39,16 @@ claude mcp add --transport http ticketwhistle https://ticketwhistle.com/mcp
 
 Example questions: *"When do Real Madrid tickets go on sale?"*, *"Which Premier League ticket sales open this week?"*
 
+## Claude plugin (connector + skill)
+
+This repository is also a Claude plugin: the remote connector above plus a "football ticket finder" skill that tells Claude how to answer ticket questions (local time, who can buy in each phase, official links) and when to offer an alert.
+
+Claude Code:
+
+```bash
+/plugin install ticketwhistle --marketplace Borbur14/ticketwhistle-mcp
+```
+
 ## Tools (4)
 
 | Tool | What it does |
