@@ -2,7 +2,7 @@
 
 TicketWhistle tells you when football tickets go on sale. It covers 300+ clubs worldwide and reads every sale date from the club's official website. It can also send a free email alert before a sale opens.
 
-It runs as a hosted service on ticketwhistle.com. There is no sign-in and no API key.
+No account is needed to ask about ticket sales.
 
 TicketWhistle never sells tickets. Every sale it lists points to the club's official ticket page, where fans buy.
 
@@ -10,9 +10,9 @@ TicketWhistle never sells tickets. Every sale it lists points to the club's offi
 
 TicketWhistle is also in the Claude connectors directory. Docs and support are at https://ticketwhistle.com/en/legal/developers.html.
 
-## Claude plugin
+## What it answers
 
-This repository is also a Claude plugin. It holds the TicketWhistle tools and a football ticket finder skill. The skill tells Claude how to answer ticket questions: the club's local time, who can buy in each phase, the official source, and when to offer an alert.
+The TicketWhistle tools and a football ticket finder skill help Claude answer ticket questions: the club's local time, who can buy in each phase, the official source, and when to offer an alert.
 
 Example questions: "When do Real Madrid tickets go on sale?" or "Which Premier League ticket sales open this week?"
 
