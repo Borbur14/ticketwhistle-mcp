@@ -1,7 +1,7 @@
 {
   "name": "ticketwhistle",
   "displayName": "TicketWhistle: football ticket sale alerts",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Find out when football tickets go on sale for 300+ clubs, read from official club websites, and set up free email alerts before sales open.",
   "author": {
     "name": "Borja Burguillos",
